@@ -34,7 +34,6 @@ import org.apache.commons.collections.map.FixedSizeSortedMap;
 import org.apache.commons.collections.map.LazyMap;
 import org.apache.commons.collections.map.LazySortedMap;
 import org.apache.commons.collections.map.ListOrderedMap;
-import org.apache.commons.collections.map.MultiValueMap;
 import org.apache.commons.collections.map.PredicatedMap;
 import org.apache.commons.collections.map.PredicatedSortedMap;
 import org.apache.commons.collections.map.TransformedMap;
@@ -1411,49 +1410,6 @@ public class MapUtils {
      */
     public static Map orderedMap(Map map) {
         return ListOrderedMap.decorate(map);
-    }
-
-    /**
-     * Creates a mult-value map backed by the given map which returns
-     * collections of type ArrayList.
-     *
-     * @param map  the map to decorate
-     * @return a multi-value map backed by the given map which returns ArrayLists of values.
-     * @see MultiValueMap
-     * @since Commons Collections 3.2
-     */
-    public static Map multiValueMap(Map map) {
-        return MultiValueMap.decorate(map);
-    }
-
-    /**
-     * Creates a multi-value map backed by the given map which returns
-     * collections of the specified type.
-     *
-     * @param map  the map to decorate
-     * @param collectionClass  the type of collections to return from the map (must contain public no-arg constructor
-     *  and extend Collection).
-     * @return a multi-value map backed by the given map which returns collections of the specified type
-     * @see MultiValueMap
-     * @since Commons Collections 3.2
-     */
-    public static Map multiValueMap(Map map, Class collectionClass) {
-        return MultiValueMap.decorate(map, collectionClass);
-    }
-
-    /**
-     * Creates a multi-value map backed by the given map which returns
-     * collections created by the specified collection factory.
-     *
-     * @param map  the map to decorate
-     * @param collectionFactory  a factor which creates collection objects
-     * @return a multi-value map backed by the given map which returns collections
-     * created by the specified collection factory
-     * @see MultiValueMap
-     * @since Commons Collections 3.2
-     */
-    public static Map multiValueMap(Map map, Factory collectionFactory) {
-        return MultiValueMap.decorate(map, collectionFactory);
     }
 
     // SortedMap decorators
