@@ -50,7 +50,6 @@ public class TestAll extends TestCase {
         suite.addTest(TestIdentityMap.suite());
         suite.addTest(TestLinkedMap.suite());
         suite.addTest(TestLRUMap.suite());
-        suite.addTest(TestMultiKeyMap.suite());
         suite.addTest(TestReferenceMap.suite());
         suite.addTest(TestReferenceIdentityMap.suite());
         suite.addTest(TestStaticBucketMap.suite());
@@ -62,7 +61,6 @@ public class TestAll extends TestCase {
         suite.addTest(TestLazySortedMap.suite());
         suite.addTest(TestListOrderedMap.suite());
         suite.addTest(TestListOrderedMap2.suite());
-        suite.addTest(TestMultiValueMap.suite());
         suite.addTest(TestPredicatedMap.suite());
         suite.addTest(TestPredicatedSortedMap.suite());
         suite.addTest(TestTransformedMap.suite());

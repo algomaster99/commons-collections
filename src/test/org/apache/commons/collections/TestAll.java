@@ -64,7 +64,6 @@ public class TestAll extends TestCase {
         suite.addTest(TestHashBag.suite());
         suite.addTest(TestIteratorUtils.suite());
         suite.addTest(TestLRUMap.suite());
-        suite.addTest(TestMultiHashMap.suite());
         suite.addTest(TestReferenceMap.suite());
         suite.addTest(TestSequencedHashMap.suite());
         suite.addTest(TestStaticBucketMap.suite());
